@@ -1,0 +1,27 @@
+{
+  "name": "ジュギョウメモ｜授業中の気づきメモ",
+  "short_name": "ジュギョウメモ",
+  "description": "「よい発言」「つまずき」などの札を選んで、名前を押すだけで記録。ひとことも足せます。授業のあとは、時間順・生徒ごと・札ごとに見返せて、通知表の所見や面談の材料に。生徒ごとの記録はそのままコピー・CSVで書き出せます。",
+  "id": "/jugyou-memo/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be123c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
